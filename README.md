@@ -6,6 +6,8 @@ Yabie is a POS and payment solution that small businesses can use to accept card
 
 When it comes to looking at statistics it might get harder to use. You can export a journal report that is an XML file, containing all the needed information, but it's hard to read it as human and calculate with it.
 
+This script is highly vibe-coded using Github Co-Pilot. Handle with care.
+
 ## Specification
 
 This Python script reads the XML file and outputs 2 csv files.
@@ -15,8 +17,6 @@ This Python script reads the XML file and outputs 2 csv files.
 The `<prefix>` is the input file name if no date is specified. If date is specified, `<prefix>` is the date in `YYYYMMDD` format, e.g. `20260328_products_summary.csv`.
 
 The script is written using Python 3.10 and uses only standard libraries.
-
-
 
 ## Usage
 
